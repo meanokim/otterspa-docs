@@ -14,7 +14,7 @@ Developer: Minyoung Kim
 1. Open the game and tap **Settings** at the top right.
 2. Tap **Cloud save → Delete account** and confirm.
 
-Your account ID, email address and the game progress backed up to the cloud are deleted immediately and can't be recovered. Progress stored on your device stays until you uninstall the app.
+Your account ID, email address and the game progress backed up to the cloud are deleted immediately and can't be recovered. Progress stored on your device stays until you uninstall the app. Your friend code, nickname, friendships (including on your friends' lists) and mail are deleted too.
 
 ## If you can't use the app
 

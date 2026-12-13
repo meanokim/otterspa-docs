@@ -14,7 +14,7 @@ Desarrollador: Minyoung Kim
 1. Abre el juego y toca **Ajustes** arriba a la derecha.
 2. Toca **Guardado en la nube → Eliminar cuenta** y confirma.
 
-Tu ID de cuenta, tu correo electrónico y el progreso guardado en la nube se eliminan al instante y no se pueden recuperar. El progreso guardado en tu dispositivo se mantiene hasta que desinstales la app.
+Tu ID de cuenta, tu correo electrónico y el progreso guardado en la nube se eliminan al instante y no se pueden recuperar. El progreso guardado en tu dispositivo se mantiene hasta que desinstales la app. También se eliminan tu código de amigo, tu apodo, tus amistades (incluidas las listas de tus amigos) y tu correo.
 
 ## Si no puedes usar la app
 
