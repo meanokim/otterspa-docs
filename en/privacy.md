@@ -16,6 +16,7 @@ The game has no separate sign-up and never asks for your name or phone number.
 - **Cloud backup**: so you can continue on a new device, your game progress (facilities, currencies, staff, missions, tutorial step, etc.) is backed up to Google Firebase servers. If you don't sign in, it is backed up under a randomly created anonymous account ID.
 - **Sign in with Google or Apple (optional)**: if you sign in from Settings, we receive that account's unique ID and email address (a relay address if you use Apple's "Hide My Email") and link your backup to it. We never receive your password.
 - **Friends and mailbox (optional)**: when you open Friends, we create a random friend code and store the nickname you choose (optional). People who become your friends with your code can see your nickname, number of open branches, last play date and your Otter Island decorations from your cloud backup (decorations, house and boat). They can't see currencies, purchases or other progress. To deliver friend gifts and mail from the developer, we store your mail and claim records.
+- **Neighbor islands and ranking**: once you place decorations on Otter Island, your island decorations from your cloud backup (decorations, house and boat), your nickname (if set) and number of open branches can be seen by other players in random island visits and the weekly heart ranking. Turn off "Show my island to neighbors" in the menu of the Neighbor islands screen to leave both. We store the hearts you receive, which islands you gave hearts to each day, and reports from other players (nickname or island); nicknames reported several times are hidden.
 - You can play the game without backup or sign-in.
 
 ## 2. Information processed automatically
@@ -30,6 +31,7 @@ The game has no separate sign-up and never asks for your name or phone number.
 | Purchase history (product, transaction ID) | Delivering and restoring paid items | Apple App Store, Google Play |
 | Account ID (anonymous, Google or Apple), email address (if signed in), game progress, a random device ID | Cloud backup and loading on another device | Google Firebase (Authentication, Cloud Functions, Firestore) |
 | Friend code, nickname, friend list, last active time, number of open branches, mail and claim records | Adding friends, visiting friends' islands, delivering gifts and mail | Google Firebase (Cloud Functions, Firestore) |
+| Public island decorations, nickname, number of open branches, hearts received and weekly rank, hearts given, reports | Neighbor island visits, hearts and weekly ranking rewards, hiding offensive nicknames | Google Firebase (Cloud Functions, Firestore) |
 | Purchase verification data (product, transaction ID, purchase token) | Checking with the store that a purchase is real to prevent fraudulent delivery | Google Firebase Cloud Functions, Apple App Store, Google Play |
 
 - Payment details (such as card numbers) are handled by each store; the developer never receives them.
@@ -41,6 +43,7 @@ The game has no separate sign-up and never asks for your name or phone number.
 - Game data on your device: deleted when you uninstall the app.
 - Cloud backup and account information: kept until you delete your account, then deleted immediately. Backups of anonymous accounts unused for 2 years are also deleted.
 - Friend code, nickname and friend list: kept until you delete your account, then deleted immediately, including from your friends' lists. Mail can no longer be claimed 30 days after it was sent (or after the period set for developer mail).
+- Public island and heart records: deleted immediately when you delete your account. The daily record of hearts you gave starts over each day. Reports are used only to review the reported island.
 - Purchase verification records (transaction IDs): kept for up to 5 years, even after account deletion, so the same purchase is never delivered twice.
 - Firebase Analytics data: kept for up to 14 months, then deleted.
 - Crashlytics data: kept for up to 90 days, then deleted.
@@ -75,4 +78,4 @@ The game is not directed at children under 14 (or the minimum age in your countr
 
 If this policy changes, the new version will be posted on this page with its effective date.
 
-- Effective date: December 13, 2026 (friends and mailbox added; previous effective date October 21, 2026)
+- Effective date: December 18, 2026 (neighbor islands and heart ranking added; previous effective date December 13, 2026)
